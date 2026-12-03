@@ -1,48 +1,48 @@
-# Dangote Refinery IPO watch - 2026-12-02
+# Dangote Refinery IPO watch - 2026-12-03
 
-**Offer window:** 2026-09-14 to 2026-10-13 (-50 days left)
+**Offer window:** 2026-09-14 to 2026-10-13 (-51 days left)
 
 _Research log. Describes inputs; recommends nothing._
 
 ## Spot prices and refining margins
 
-Latest EIA observation: **2026-11-24**
+Latest EIA observation: **2026-12-01**
 
 | Series | Level |
 |---|---:|
-| Brent | $91.80/bbl |
-| WTI | $82.24/bbl |
-| Brent-WTI spread | $9.56/bbl |
-| Gasoline, US Gulf Coast | $2.4090/gal |
-| ULSD, US Gulf Coast | $3.6360/gal |
-| **3:2:1 crack vs Brent** | **$26.56/bbl** |
-| 3:2:1 crack vs WTI | $36.12/bbl |
-| Gasoline crack vs Brent | $9.38/bbl |
-| Diesel crack vs Brent | $60.91/bbl |
+| Brent | $98.28/bbl |
+| WTI | $86.72/bbl |
+| Brent-WTI spread | $11.56/bbl |
+| Gasoline, US Gulf Coast | $2.5320/gal |
+| ULSD, US Gulf Coast | $3.7370/gal |
+| **3:2:1 crack vs Brent** | **$24.93/bbl** |
+| 3:2:1 crack vs WTI | $36.49/bbl |
+| Gasoline crack vs Brent | $8.06/bbl |
+| Diesel crack vs Brent | $58.67/bbl |
 
-30-day mean 3:2:1 crack vs Brent: **$35.23/bbl**. H1 2026 realised gross margin was $24.5/bbl (Renaissance Capital).
+30-day mean 3:2:1 crack vs Brent: **$32.54/bbl**. H1 2026 realised gross margin was $24.5/bbl (Renaissance Capital).
 
 ## FX
 
-- USD/NGN official: **1,366.70**
+- USD/NGN official: **1,361.68**
 - USD/NGN parallel: not captured this run (pass `--parallel`)
 
 ## What ₦525 implies at these margins
 
-At USD/NGN 1,366.70, 124.23bn shares × ₦525 = **$47.72bn** market cap; adding $5.67bn secured debt gives **$53.39bn** enterprise value (cash not disclosed, so EV is overstated).
+At USD/NGN 1,361.68, 124.23bn shares × ₦525 = **$47.90bn** market cap; adding $5.67bn secured debt gives **$53.57bn** enterprise value (cash not disclosed, so EV is overstated).
 
-- At **today's** crack ($26.56/bbl): EV/EBITDA ≈ **10.6×**
-- At the **H1 2026 realised** margin ($24.5/bbl): EV/EBITDA ≈ **11.6×**
+- At **today's** crack ($24.93/bbl): EV/EBITDA ≈ **11.4×**
+- At the **H1 2026 realised** margin ($24.5/bbl): EV/EBITDA ≈ **11.7×**
 
 ### Margin sensitivity
 
 | Gross margin $/bbl | Implied annual EBITDA $bn | EV/EBITDA |
 |---:|---:|---:|
-| 8.0 | 1.07 | 50.0× |
-| 12.0 | 1.92 | 27.8× |
-| 16.0 | 2.78 | 19.2× |
-| 20.0 | 3.63 | 14.7× |
-| 24.5 | 4.59 | 11.6× |
+| 8.0 | 1.07 | 50.2× |
+| 12.0 | 1.92 | 27.9× |
+| 16.0 | 2.78 | 19.3× |
+| 20.0 | 3.63 | 14.8× |
+| 24.5 | 4.59 | 11.7× |
 | 30.0 | 5.77 | 9.3× |
 | 40.0 | 7.90 | 6.8× |
 | 50.0 | 10.04 | 5.3× |
@@ -60,15 +60,15 @@ _Model: 650,000 bpd nameplate × 90% utilisation × 365 days × (margin − $3/b
 
 | Date | Articles |
 |---|---:|
-| 2026-11-23 | 17 |
 | 2026-11-24 | 39 |
 | 2026-11-25 | 35 |
 | 2026-11-26 | 25 |
 | 2026-11-27 | 18 |
 | 2026-11-28 | 15 |
 | 2026-11-29 | 17 |
-| 2026-11-30 | 65 |
-| 2026-12-01 | 114 |
-| 2026-12-02 | 1 |
+| 2026-11-30 | 66 |
+| 2026-12-01 | 128 |
+| 2026-12-02 | 51 |
+| 2026-12-03 | 8 |
 
 _Google News, Nigeria edition. Volume only - no sentiment scoring, because a headline count is evidence of attention, not of quality._
