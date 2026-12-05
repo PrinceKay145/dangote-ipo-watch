@@ -1,6 +1,6 @@
-# Dangote Refinery IPO watch - 2026-12-04
+# Dangote Refinery IPO watch - 2026-12-05
 
-**Offer window:** 2026-09-14 to 2026-10-13 (-52 days left)
+**Offer window:** 2026-09-14 to 2026-10-13 (-53 days left)
 
 _Research log. Describes inputs; recommends nothing._
 
@@ -24,12 +24,12 @@ Latest EIA observation: **2026-12-01**
 
 ## FX
 
-- USD/NGN official: **1,366.17**
+- USD/NGN official: **1,369.03**
 - USD/NGN parallel: not captured this run (pass `--parallel`)
 
 ## What ₦525 implies at these margins
 
-At USD/NGN 1,366.17, 124.23bn shares × ₦525 = **$47.74bn** market cap; adding $5.67bn secured debt gives **$53.41bn** enterprise value (cash not disclosed, so EV is overstated).
+At USD/NGN 1,369.03, 124.23bn shares × ₦525 = **$47.64bn** market cap; adding $5.67bn secured debt gives **$53.31bn** enterprise value (cash not disclosed, so EV is overstated).
 
 - At **today's** crack ($24.93/bbl): EV/EBITDA ≈ **11.4×**
 - At the **H1 2026 realised** margin ($24.5/bbl): EV/EBITDA ≈ **11.6×**
@@ -38,13 +38,13 @@ At USD/NGN 1,366.17, 124.23bn shares × ₦525 = **$47.74bn** market cap; adding
 
 | Gross margin $/bbl | Implied annual EBITDA $bn | EV/EBITDA |
 |---:|---:|---:|
-| 8.0 | 1.07 | 50.0× |
-| 12.0 | 1.92 | 27.8× |
+| 8.0 | 1.07 | 49.9× |
+| 12.0 | 1.92 | 27.7× |
 | 16.0 | 2.78 | 19.2× |
 | 20.0 | 3.63 | 14.7× |
 | 24.5 | 4.59 | 11.6× |
-| 30.0 | 5.77 | 9.3× |
-| 40.0 | 7.90 | 6.8× |
+| 30.0 | 5.77 | 9.2× |
+| 40.0 | 7.90 | 6.7× |
 | 50.0 | 10.04 | 5.3× |
 
 _Model: 650,000 bpd nameplate × 90% utilisation × 365 days × (margin − $3/bbl opex). Calibrated so the H1 inputs reproduce RenCap's $2.6bn H1 EBITDA. An order of magnitude, not a valuation._
@@ -60,15 +60,15 @@ _Model: 650,000 bpd nameplate × 90% utilisation × 365 days × (margin − $3/b
 
 | Date | Articles |
 |---|---:|
-| 2026-11-25 | 35 |
 | 2026-11-26 | 25 |
 | 2026-11-27 | 18 |
 | 2026-11-28 | 15 |
 | 2026-11-29 | 17 |
 | 2026-11-30 | 73 |
-| 2026-12-01 | 137 |
-| 2026-12-02 | 57 |
-| 2026-12-03 | 25 |
-| 2026-12-04 | 27 |
+| 2026-12-01 | 141 |
+| 2026-12-02 | 58 |
+| 2026-12-03 | 27 |
+| 2026-12-04 | 40 |
+| 2026-12-05 | 19 |
 
 _Google News, Nigeria edition. Volume only - no sentiment scoring, because a headline count is evidence of attention, not of quality._
