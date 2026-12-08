@@ -1,6 +1,6 @@
-# Dangote Refinery IPO watch - 2026-12-07
+# Dangote Refinery IPO watch - 2026-12-08
 
-**Offer window:** 2026-09-14 to 2026-10-13 (-55 days left)
+**Offer window:** 2026-09-14 to 2026-10-13 (-56 days left)
 
 _Research log. Describes inputs; recommends nothing._
 
@@ -24,25 +24,25 @@ Latest EIA observation: **2026-12-01**
 
 ## FX
 
-- USD/NGN official: **1,363.64**
+- USD/NGN official: **1,367.46**
 - USD/NGN parallel: not captured this run (pass `--parallel`)
 
 ## What ₦525 implies at these margins
 
-At USD/NGN 1,363.64, 124.23bn shares × ₦525 = **$47.83bn** market cap; adding $5.67bn secured debt gives **$53.50bn** enterprise value (cash not disclosed, so EV is overstated).
+At USD/NGN 1,367.46, 124.23bn shares × ₦525 = **$47.69bn** market cap; adding $5.67bn secured debt gives **$53.36bn** enterprise value (cash not disclosed, so EV is overstated).
 
 - At **today's** crack ($24.93/bbl): EV/EBITDA ≈ **11.4×**
-- At the **H1 2026 realised** margin ($24.5/bbl): EV/EBITDA ≈ **11.7×**
+- At the **H1 2026 realised** margin ($24.5/bbl): EV/EBITDA ≈ **11.6×**
 
 ### Margin sensitivity
 
 | Gross margin $/bbl | Implied annual EBITDA $bn | EV/EBITDA |
 |---:|---:|---:|
-| 8.0 | 1.07 | 50.1× |
+| 8.0 | 1.07 | 50.0× |
 | 12.0 | 1.92 | 27.8× |
-| 16.0 | 2.78 | 19.3× |
+| 16.0 | 2.78 | 19.2× |
 | 20.0 | 3.63 | 14.7× |
-| 24.5 | 4.59 | 11.7× |
+| 24.5 | 4.59 | 11.6× |
 | 30.0 | 5.77 | 9.3× |
 | 40.0 | 7.90 | 6.8× |
 | 50.0 | 10.04 | 5.3× |
@@ -60,15 +60,15 @@ _Model: 650,000 bpd nameplate × 90% utilisation × 365 days × (margin − $3/b
 
 | Date | Articles |
 |---|---:|
-| 2026-11-28 | 15 |
 | 2026-11-29 | 17 |
 | 2026-11-30 | 74 |
 | 2026-12-01 | 144 |
 | 2026-12-02 | 61 |
-| 2026-12-03 | 31 |
-| 2026-12-04 | 49 |
-| 2026-12-05 | 23 |
+| 2026-12-03 | 32 |
+| 2026-12-04 | 51 |
+| 2026-12-05 | 24 |
 | 2026-12-06 | 14 |
-| 2026-12-07 | 29 |
+| 2026-12-07 | 35 |
+| 2026-12-08 | 27 |
 
 _Google News, Nigeria edition. Volume only - no sentiment scoring, because a headline count is evidence of attention, not of quality._
