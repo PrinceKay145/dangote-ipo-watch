@@ -1,6 +1,6 @@
-# Dangote Refinery IPO watch - 2026-12-11
+# Dangote Refinery IPO watch - 2026-12-12
 
-**Offer window:** 2026-09-14 to 2026-10-13 (-59 days left)
+**Offer window:** 2026-09-14 to 2026-10-13 (-60 days left)
 
 _Research log. Describes inputs; recommends nothing._
 
@@ -24,25 +24,25 @@ Latest EIA observation: **2026-12-08**
 
 ## FX
 
-- USD/NGN official: **1,376.98**
+- USD/NGN official: **1,384.44**
 - USD/NGN parallel: not captured this run (pass `--parallel`)
 
 ## What ₦525 implies at these margins
 
-At USD/NGN 1,376.98, 124.23bn shares × ₦525 = **$47.37bn** market cap; adding $5.67bn secured debt gives **$53.04bn** enterprise value (cash not disclosed, so EV is overstated).
+At USD/NGN 1,384.44, 124.23bn shares × ₦525 = **$47.11bn** market cap; adding $5.67bn secured debt gives **$52.78bn** enterprise value (cash not disclosed, so EV is overstated).
 
-- At **today's** crack ($13.09/bbl): EV/EBITDA ≈ **24.6×**
-- At the **H1 2026 realised** margin ($24.5/bbl): EV/EBITDA ≈ **11.6×**
+- At **today's** crack ($13.09/bbl): EV/EBITDA ≈ **24.5×**
+- At the **H1 2026 realised** margin ($24.5/bbl): EV/EBITDA ≈ **11.5×**
 
 ### Margin sensitivity
 
 | Gross margin $/bbl | Implied annual EBITDA $bn | EV/EBITDA |
 |---:|---:|---:|
-| 8.0 | 1.07 | 49.7× |
-| 12.0 | 1.92 | 27.6× |
-| 16.0 | 2.78 | 19.1× |
-| 20.0 | 3.63 | 14.6× |
-| 24.5 | 4.59 | 11.6× |
+| 8.0 | 1.07 | 49.4× |
+| 12.0 | 1.92 | 27.5× |
+| 16.0 | 2.78 | 19.0× |
+| 20.0 | 3.63 | 14.5× |
+| 24.5 | 4.59 | 11.5× |
 | 30.0 | 5.77 | 9.2× |
 | 40.0 | 7.90 | 6.7× |
 | 50.0 | 10.04 | 5.3× |
@@ -60,15 +60,15 @@ _Model: 650,000 bpd nameplate × 90% utilisation × 365 days × (margin − $3/b
 
 | Date | Articles |
 |---|---:|
-| 2026-12-02 | 62 |
 | 2026-12-03 | 33 |
 | 2026-12-04 | 51 |
 | 2026-12-05 | 24 |
 | 2026-12-06 | 14 |
 | 2026-12-07 | 37 |
 | 2026-12-08 | 35 |
-| 2026-12-09 | 28 |
+| 2026-12-09 | 29 |
 | 2026-12-10 | 14 |
 | 2026-12-11 | 13 |
+| 2026-12-12 | 2 |
 
 _Google News, Nigeria edition. Volume only - no sentiment scoring, because a headline count is evidence of attention, not of quality._
