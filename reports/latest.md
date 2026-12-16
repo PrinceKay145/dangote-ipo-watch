@@ -60,7 +60,6 @@ _Model: 650,000 bpd nameplate × 90% utilisation × 365 days × (margin − $3/b
 
 | Date | Articles |
 |---|---:|
-| 2026-12-06 | 14 |
 | 2026-12-07 | 37 |
 | 2026-12-08 | 36 |
 | 2026-12-09 | 30 |
@@ -68,7 +67,8 @@ _Model: 650,000 bpd nameplate × 90% utilisation × 365 days × (margin − $3/b
 | 2026-12-11 | 15 |
 | 2026-12-12 | 2 |
 | 2026-12-13 | 7 |
-| 2026-12-14 | 35 |
-| 2026-12-15 | 18 |
+| 2026-12-14 | 36 |
+| 2026-12-15 | 20 |
+| 2026-12-16 | 28 |
 
 _Google News, Nigeria edition. Volume only - no sentiment scoring, because a headline count is evidence of attention, not of quality._
