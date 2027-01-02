@@ -1,6 +1,6 @@
-# Dangote Refinery IPO watch - 2027-01-01
+# Dangote Refinery IPO watch - 2027-01-02
 
-**Offer window:** 2026-09-14 to 2026-10-13 (-80 days left)
+**Offer window:** 2026-09-14 to 2026-10-13 (-81 days left)
 
 _Research log. Describes inputs; recommends nothing._
 
@@ -24,12 +24,12 @@ Latest EIA observation: **2026-12-15**
 
 ## FX
 
-- USD/NGN official: **1,388.94**
+- USD/NGN official: **1,388.62**
 - USD/NGN parallel: not captured this run (pass `--parallel`)
 
 ## What ₦525 implies at these margins
 
-At USD/NGN 1,388.94, 124.23bn shares × ₦525 = **$46.96bn** market cap; adding $5.67bn secured debt gives **$52.63bn** enterprise value (cash not disclosed, so EV is overstated).
+At USD/NGN 1,388.62, 124.23bn shares × ₦525 = **$46.97bn** market cap; adding $5.67bn secured debt gives **$52.64bn** enterprise value (cash not disclosed, so EV is overstated).
 
 - At **today's** crack ($23.18/bbl): EV/EBITDA ≈ **12.2×**
 - At the **H1 2026 realised** margin ($24.5/bbl): EV/EBITDA ≈ **11.5×**
@@ -60,8 +60,6 @@ _Model: 650,000 bpd nameplate × 90% utilisation × 365 days × (margin − $3/b
 
 | Date | Articles |
 |---|---:|
-| 2026-12-22 | 11 |
-| 2026-12-23 | 29 |
 | 2026-12-24 | 12 |
 | 2026-12-25 | 3 |
 | 2026-12-26 | 2 |
@@ -70,5 +68,7 @@ _Model: 650,000 bpd nameplate × 90% utilisation × 365 days × (margin − $3/b
 | 2026-12-29 | 10 |
 | 2026-12-30 | 10 |
 | 2026-12-31 | 3 |
+| 2027-01-01 | 6 |
+| 2027-01-02 | 2 |
 
 _Google News, Nigeria edition. Volume only - no sentiment scoring, because a headline count is evidence of attention, not of quality._
